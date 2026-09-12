@@ -16,6 +16,7 @@ const showcaseDetails: Record<
   string,
   Pick<DesignShowcaseGame, "accent" | "mode" | "code">
 > = {
+  "plants-vs-zombies": { accent: "#b1cd7a", mode: "CAMPAIGN", code: "PVZ-31" },
   snake: { accent: "#8b5cf6", mode: "ENDLESS", code: "SNK-01" },
   pong: { accent: "#38bdf8", mode: "DUEL", code: "PNG-02" },
   "reaction-time": { accent: "#f472b6", mode: "TIMED", code: "RCT-03" },

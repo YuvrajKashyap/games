@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import Link from "next/link";
 import { GamePlayer } from "@/components/games/game-player";
+import { GameActivityContext } from "@/features/games/shared/game-activity";
 import type { GamePageData } from "@/types/game";
 
 type GamePageViewProps = {
@@ -586,7 +587,9 @@ export function GamePageView({ data }: GamePageViewProps) {
         <div className="theater-stage">
           <div className={`theater-iris${irisOpen ? " theater-iris--open" : ""}`}>
             <div className="theater-content">
-              <GamePlayer key={`${game.slug}-${instanceKey}`} slug={game.slug} />
+              <GameActivityContext.Provider value={!howToPlayOpen}>
+                <GamePlayer key={`${game.slug}-${instanceKey}`} slug={game.slug} />
+              </GameActivityContext.Provider>
             </div>
           </div>
         </div>

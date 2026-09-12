@@ -387,6 +387,7 @@ export function Design4() {
                   <div className="relative flex-1 overflow-hidden bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.06),rgba(255,255,255,0.015)_55%,rgba(0,0,0,0.18))]">
                     <Image
                       src={game.thumbnail}
+                      unoptimized={game.href === "/games/plants-vs-zombies"}
                       alt={game.title}
                       fill
                       className="object-contain p-3 transition-transform duration-500 group-hover:scale-[1.03]"

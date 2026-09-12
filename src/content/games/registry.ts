@@ -2,6 +2,28 @@ import type { GameCatalogEntry } from "@/types/game";
 
 export const gameCatalog = [
   {
+    slug: "plants-vs-zombies",
+    title: "Plants vs. Zombies",
+    shortDescription: "Grow your defense. A storybook garden siege with 12 campaign levels, eight plant allies, and endless survival.",
+    description: "Garden Siege is an original browser adaptation of lane-defense gameplay: collect sunshine, plant a defense, and protect five lanes against six enemy types. Play a 12-level day-to-night campaign, unlock eight plants, earn stars, discover the almanac, and test your garden in endless survival. Original illustrated characters and synthesized sound, with local campaign saves.",
+    thumbnail: "/games/plants-vs-zombies/thumbnail.png",
+    genre: "Strategy",
+    tags: ["Tower Defense", "Campaign", "Canvas", "Survival"],
+    controls: { summary: "Choose a seed packet, then click a lawn tile. Collect sunshine and defend every lane.", items: [
+      { label: "Plant", action: "Click a seed packet, then a tile. Keys 1–8 select seeds." },
+      { label: "Sunshine", action: "Click suns to collect. C collects all visible suns." },
+      { label: "Keyboard", action: "Arrow keys choose a tile; Enter plants." },
+      { label: "Shovel", action: "X selects the shovel. Click a plant to remove it." },
+      { label: "Pause", action: "P or the Pause button. Switching tabs also pauses." },
+    ] },
+    difficulty: "medium", sessionLength: "3–6 min", releaseDate: "2026-09-12",
+    status: "live", featured: true, published: true, supports: ["mouse", "keyboard", "touch"],
+    mobileSupport: "desktop-best", version: "1.0.0", libraryOrder: 0, featurePriority: 0,
+    developerNotes: "Original Garden Siege adaptation, not the complete commercial PvZ release. Twelve original levels, eight plants, six enemies, fixed-step simulation, local saves, procedural character art, synthesized audio, and endless mode.",
+    howToPlay: { summary: "Grow sunflowers, collect sunshine, and build a defense before the zombies reach your porch.", tips: ["Plant sunflowers early to fund your defense.", "Cover every lane. Wall-nuts protect shooters; Cherry Bombs rescue emergencies.", "Each lawnmower saves its lane once. Keep four to earn three stars.", "Landscape or a desktop screen offers the best view."] },
+    relatedSlugs: ["minesweeper", "cookie-clicker"],
+  },
+  {
     slug: "snake",
     title: "Snake",
     shortDescription:

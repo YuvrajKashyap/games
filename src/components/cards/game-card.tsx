@@ -25,6 +25,7 @@ export function GameCard({ game }: GameCardProps) {
           <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(6,5,12,0.2),rgba(6,5,12,0.84)),radial-gradient(circle_at_top_right,rgba(155,107,255,0.26),transparent_32%)]" />
           <Image
             src={game.thumbnail}
+            unoptimized={game.slug === "plants-vs-zombies"}
             alt={`${game.title} cover art`}
             fill
             className="object-contain p-3 opacity-90 transition duration-200 group-hover:scale-[1.02]"

@@ -154,7 +154,13 @@ const GeometryDashGame = dynamic(() => import("@/features/games/geometry-dash"),
   loading: GameLoadingState,
 });
 
+const PlantsVsZombiesGame = dynamic(() => import("@/features/games/plants-vs-zombies"), {
+  ssr: false,
+  loading: GameLoadingState,
+});
+
 export const gameComponentMap: Record<GameSlug, React.ComponentType> = {
+  "plants-vs-zombies": PlantsVsZombiesGame,
   snake: SnakeGame,
   pong: PongGame,
   "reaction-time": ReactionTimeGame,
